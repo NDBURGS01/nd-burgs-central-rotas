@@ -1,0 +1,11 @@
+CHAVE AZUL RUN 3D — pacote GitHub Pages
+
+1. Extraia o ZIP.
+2. Envie o arquivo index.html para a raiz do seu repositório GitHub.
+3. Em Settings > Pages, publique pela branch principal e pasta /root.
+4. O jogo carrega Three.js por CDN e precisa de internet para iniciar o 3D.
+5. O progresso é salvo no armazenamento local do navegador e não sincroniza automaticamente entre aparelhos.
+
+Controles: setas ou A/D para mudar de pista; seta para cima/W/Espaço para pular; seta para baixo/S para deslizar; X para poder; P para pausar. No celular, deslize na tela ou use os botões.
+
+Economia: cada chave azul vale 10.000 moedas virtuais. Skins e veículos são comprados com moedas do jogo.
